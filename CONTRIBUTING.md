@@ -4,7 +4,7 @@ Welcome to b2v! We welcome contributions from everyone. Whether you are a new co
 
 ## Code of Conduct
 
-Please read our [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) to understand our expectations for respectful interaction.
+We expect respectful and constructive interaction from everyone who takes part in this project.
 
 ## How to Contribute
 

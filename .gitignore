@@ -34,5 +34,6 @@ docs/.vitepress/cache/
 # Environment files
 .env
 
-# Cargo.lock is often generated and can be ignored if dependency management is handled elsewhere, or kept if required for reproducibility.
-Cargo.lock
+# Cargo.lock is tracked on purpose: b2v ships a binary, and CI keys its cargo
+# cache on hashFiles('Cargo.lock'), so the lockfile must stay in the repository.
+!Cargo.lock

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: "If you use b2v in research, benchmarks, or production documentation, please cite it as below."
+title: "b2v"
+abstract: "Store large files as video streams"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/b2v"
+url: "https://github.com/fabriziosalmi/b2v"
+license: "MIT"
+version: "0.1.2"
+date-released: "2025-12-12"
+keywords:
+  - "experimental"
+  - "rust"
+  - "storage"
+  - "video-encoding"
+  - "cli"
+  - "data-storage"
+  - "steganography"
+  - "video"
+  - "developer-tools"
+  - "open-source"
